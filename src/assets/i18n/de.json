@@ -26,15 +26,15 @@
     },
     "PROJECT_2": {
       "TITLE": "EasyTask",
-      "DESCRIPTION": "Eine CRUD-Anwendung zur Aufgabenverwaltung, entwickelt mit Angular Implementiert Features wie dynamische Listenfilterung, Formularvalidierung und LocalStorage-Persistenz in einem modernen, responsiven Layout."
+      "DESCRIPTION": "Angular-basierte Produktivitäts-App fokussiert auf effiziente Single-User-Workflows. Implementiert eine komponentengestützte UI-Architektur, reaktive Formularvalidierung und datenbankfreie Zustandspersistenz via HTML5 LocalStorage. Beinhaltet eine dynamische Filter- und Sortier-Engine für effizientes Aufgabenmanagement."
     },
     "PROJECT_3": {
       "TITLE": "Order of the Chosen",
-      "DESCRIPTION": "Deine Fähigkeiten sind in diesem objektorientierten Jump-, Run- und Throw-Abenteuer gefragt. Übernimm die Kontrolle über Flicker, meistere seine Fähigkeiten und bekämpfe wilde Gegner, um sein Reich von der Tyrannei eines mächtigen Ork-Kriegsherrn zu befreien."
+      "DESCRIPTION": "Ein von Grund auf in nativem Vanilla JS (ES6+) entwickelter 2D-Game-Engine-Prototyp — ohne Frameworks. Implementiert eine eigene Game-Loop, Echtzeit-Kollisionserkennung und dynamisches Sprite-Animations-Rendering. RPG-Charakterwerte und Fortschritte werden algorithmisch berechnet — ein Beweis für tiefe OOP-Kenntnisse, mathematische Logik und performante Canvas-Steuerung."
     },
     "PROJECT_4": {
       "TITLE": "Pokedex",
-      "DESCRIPTION": "Dieser interaktive Pokédex ermöglicht es, eine riesige Sammlung von Pokémon zu durchsuchen und zu entdecken. Alle Daten werden live von der PokéAPI abgerufen und dynamisch mit Vanilla-JavaScript, HTML und CSS gerendert."
+      "DESCRIPTION": "Leichtgewichtige, datengetriebene SPA in nativem Vanilla JS (ES6+). Bezieht Live-Daten von der REST-PokéAPI via async/await und Promises, verarbeitet durch native Array-Methoden. Optimiert mit clientseitigem Caching zur Reduzierung von Netzwerk-Requests und Scroll-basierter Paginierung (Lazy Loading) für effizientes Rendering bei großen Datenmengen."
     }
   },
   "ABOUT": {
