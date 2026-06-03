@@ -22,19 +22,19 @@
     "CODE": "Code",
     "PROJECT_1": {
       "TITLE": "JOIN",
-      "DESCRIPTION": "A Kanban-style task manager designed to optimize team workflows. Users can create tasks, assign them to team members, define categories, and visually track progress on an interactive board."
+      "DESCRIPTION": "Reactive SPA built with Angular and RxJS. State is managed via BehaviorSubjects, enabling fully asynchronous data flow across tasks, contacts, and authentication. Firebase powers real-time board synchronization and secure sign-in. Features include drag-and-drop status transitions, a dynamic member assignment system, and a priority matrix — all in a responsive, production-ready UI."
     },
     "PROJECT_2": {
       "TITLE": "EasyTask",
-      "DESCRIPTION": "A CRUD application for task management developed with Angular. Implements features such as dynamic list filtering, form validation, and LocalStorage persistence in a modern, responsive layout."
+      "DESCRIPTION": "Angular-based productivity app with a focus on single-user task workflows. Implements component-driven UI architecture, reactive form validation, and database-independent state persistence via HTML5 LocalStorage. Features a dynamic filtering and sorting engine for efficient task management."
     },
     "PROJECT_3": {
       "TITLE": "Order of the Chosen",
-      "DESCRIPTION": "Your skills are required in this object-oriented jump, run, and throw adventure. Take control of Flicker, master his abilities, and fight wild enemies to free his realm from the tyranny of a powerful Orc Warlord."
+      "DESCRIPTION": "A 2D game engine prototype built from scratch in native Vanilla JS (ES6+) — no frameworks. Implements a custom game loop, real-time collision detection, and dynamic sprite animation rendering. RPG character stats and progression are computed algorithmically, demonstrating deep OOP, mathematical logic, and performant Canvas control."
     },
     "PROJECT_4": {
       "TITLE": "Pokedex",
-      "DESCRIPTION": "This interactive Pokédex allows users to browse and discover a vast collection of Pokémon. All data is fetched live from the PokéAPI and rendered dynamically using Vanilla JavaScript, HTML, and CSS."
+      "DESCRIPTION": "Lightweight, data-driven SPA in native Vanilla JS (ES6+). Fetches live data from the REST PokéAPI via async/await and Promises, processed through native Array methods. Optimized with client-side caching to minimize network requests and scroll-based pagination (lazy loading) for efficient rendering at scale."
     }
   },
   "ABOUT": {

@@ -1,0 +1,38 @@
+<div
+  class="w-full overflow-hidden rounded-lg border border-border bg-background font-mono shadow-2xl shadow-accent/10 transition-transform duration-500 hover:scale-105 lg:rotate-3 hover:rotate-0"
+>
+  <div
+    class="flex items-center gap-2 border-b border-zinc-700 bg-zinc-950 px-4 py-3"
+  >
+    <span class="h-3 w-3 rounded-full bg-red-400"></span>
+    <span class="h-3 w-3 rounded-full bg-yellow-400"></span>
+    <span class="h-3 w-3 rounded-full bg-green-400"></span>
+    <span class="ml-auto text-xs text-zinc-500">alex.ts</span>
+  </div>
+
+  <pre class="overflow-x-auto p-5 text-left text-sm leading-relaxed text-zinc-300"><span class="text-zinc-500">// Developer Profile</span>
+
+<span class="text-blue-400">const</span> <span class="text-pink-300">TECH_STACK</span> = [
+  <span class="text-green-400">'Angular'</span>,    <span class="text-green-400">'TypeScript'</span>,
+  <span class="text-green-400">'RxJS'</span>,       <span class="text-green-400">'TailwindCSS'</span>,
+] <span class="text-blue-400">as const</span>;
+
+<span class="text-blue-400">type</span> <span class="text-purple-400">TechStack</span> =
+  (<span class="text-blue-400">typeof</span> <span class="text-pink-300">TECH_STACK</span>)[<span class="text-purple-400">number</span>];
+
+<span class="text-blue-400">interface</span> <span class="text-purple-400">DeveloperProfile</span> &#123;
+  <span class="text-blue-400">readonly</span> name:      <span class="text-purple-400">string</span>;
+  <span class="text-blue-400">readonly</span> role:      <span class="text-green-400">'Frontend Developer'</span>;
+  <span class="text-blue-400">readonly</span> location:  <span class="text-purple-400">string</span>;
+  <span class="text-blue-400">readonly</span> stack:     <span class="text-blue-400">readonly</span> <span class="text-purple-400">TechStack</span>[];
+  <span class="text-blue-400">readonly</span> available: <span class="text-purple-400">boolean</span>;
+&#125;
+
+<span class="text-blue-400">const</span> <span class="text-pink-300">alex</span>: <span class="text-purple-400">DeveloperProfile</span> = &#123;
+  name:      <span class="text-green-400">'Alex Russotto'</span>,
+  role:      <span class="text-green-400">'Frontend Developer'</span>,
+  location:  <span class="text-green-400">'Germany'</span>,
+  stack:     <span class="text-pink-300">TECH_STACK</span>,
+  available: <span class="text-amber-400">true</span>,
+&#125;;</pre>
+</div>

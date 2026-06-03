@@ -2,10 +2,11 @@ import { Component, signal } from '@angular/core';
 import { Button } from '@app/shared/button/button';
 import { TypewriterDirective } from '@app/shared/directives/typewriter.directive';
 import { TranslatePipe } from '@ngx-translate/core';
+import { AboutMeCode } from './about-me-code/about-me-code';
 
 @Component({
   selector: 'app-about-me-section',
-  imports: [TranslatePipe, TypewriterDirective, Button],
+  imports: [TranslatePipe, TypewriterDirective, Button, AboutMeCode],
   templateUrl: './about-me-section.html',
   styleUrl: './about-me-section.css',
 })
