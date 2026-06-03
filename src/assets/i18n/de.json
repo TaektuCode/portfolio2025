@@ -22,7 +22,7 @@
     "CODE": "Code",
     "PROJECT_1": {
       "TITLE": "JOIN",
-      "DESCRIPTION": "Ein Task-Manager im Kanban-Stil, entwickelt zur Optimierung von Team-Workflows. Nutzer können Aufgaben erstellen, sie Teammitgliedern zuweisen, Kategorien festlegen und den Fortschritt visuell auf einem interaktiven Board verfolgen."
+      "DESCRIPTION": "Reaktive SPA auf Basis von Angular und RxJS. Der Zustand wird über BehaviorSubjects verwaltet und ermöglicht einen vollständig asynchronen Datenfluss für Tasks, Kontakte und Authentifizierung. Firebase übernimmt die Echtzeit-Synchronisation der Kanban-Boards sowie die sichere Anmeldung. Features: Drag-and-Drop-Statuswechsel, dynamisches Mitgliederzuweisungssystem und Prioritätsmatrix — verpackt in einem responsiven, produktionsreifen UI."
     },
     "PROJECT_2": {
       "TITLE": "EasyTask",
